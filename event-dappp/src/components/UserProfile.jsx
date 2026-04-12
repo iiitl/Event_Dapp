@@ -41,7 +41,7 @@
 //     if (!address || typeof address !== 'string') return '';
 //     return `${address.substring(0, 6)}...${address.substring(address.length - 4)}`;
 //   };
-  
+
 //   // Helper function to get event name from its ID
 //   const getEventName = (eventId) => {
 //     const event = allEvents?.find(e => e.eventId === eventId);
@@ -75,7 +75,7 @@
 //           </div>
 //         </div>
 //       </div>
-      
+
 //       {/* Created Events Section */}
 //       <div className="profile-section">
 //         <div className="section-header">
@@ -84,7 +84,7 @@
 //             {userEvents && userEvents.length > 0 ? `${userEvents.length} event${userEvents.length !== 1 ? 's' : ''}` : 'No events'}
 //           </div>
 //         </div>
-        
+
 //         {userEvents && userEvents.length > 0 ? (
 //           <div className="events-grid">
 //             {userEvents.map((event) => (
@@ -97,9 +97,9 @@
 //                     </span>
 //                   </div>
 //                 </div>
-                
+
 //                 <p className="event-description">{event.description || 'No description available'}</p>
-                
+
 //                 <div className="event-details-grid">
 //                   <div className="detail-item">
 //                     <span className="detail-label">Tickets Sold</span>
@@ -113,19 +113,19 @@
 //                       </div>
 //                     </span>
 //                   </div>
-                  
+
 //                   <div className="detail-item">
 //                     <span className="detail-label">Ticket Price</span>
 //                     <span className="detail-value price">{safeFormatEther(event.baseTicketPrice)} ETH</span>
 //                   </div>
-                  
+
 //                   {event.venue && (
 //                     <div className="detail-item">
 //                       <span className="detail-label">Venue</span>
 //                       <span className="detail-value">{event.venue}</span>
 //                     </div>
 //                   )}
-                  
+
 //                   {event.date && (
 //                     <div className="detail-item">
 //                       <span className="detail-label">Date</span>
@@ -149,7 +149,7 @@
 //           </div>
 //         )}
 //       </div>
-      
+
 //       {/* Owned Tickets Section */}
 //       <div className="profile-section">
 //         <div className="section-header">
@@ -158,7 +158,7 @@
 //             {userTickets && userTickets.length > 0 ? `${userTickets.length} ticket${userTickets.length !== 1 ? 's' : ''}` : 'No tickets'}
 //           </div>
 //         </div>
-        
+
 //         {userTickets && userTickets.length > 0 ? (
 //           <div className="tickets-grid">
 //             {userTickets.map((ticket) => (
@@ -170,7 +170,7 @@
 //                   {/* Display the event name here */}
 //                   <h4 className="ticket-event-name">{getEventName(ticket.eventId)}</h4>
 //                 </div>
-                
+
 //                 <div className="ticket-details">
 //                   <div className="ticket-detail">
 //                     <span className="label">Ticket ID</span>
@@ -187,7 +187,7 @@
 //                     </div>
 //                   )}
 //                 </div>
-                
+
 //                 <div className="ticket-footer">
 //                   <div className="ticket-status">Valid</div>
 //                 </div>
@@ -226,7 +226,7 @@
 //  * Component to display the user's profile, including their created events, owned tickets, and level progression.
 //  */
 // const UserProfile = ({ userEvents, userTickets, currentAccount, allEvents, userInfo }) => {
-  
+
 //   // Helper functions
 //   const safeFormatEther = (value) => {
 //     try {
@@ -254,7 +254,7 @@
 //     if (!address || typeof address !== 'string') return '';
 //     return `${address.substring(0, 6)}...${address.substring(address.length - 4)}`;
 //   };
-  
+
 //   const getEventName = (eventId) => {
 //     const event = allEvents?.find(e => e.eventId === eventId);
 //     return event?.name || 'Unknown Event';
@@ -263,7 +263,7 @@
 //   // Level system helper functions based on contract logic
 //   const getLevelInfo = (ticketsBought) => {
 //     const tickets = parseInt(ticketsBought || 0);
-    
+
 //     if (tickets < 3) {
 //       return {
 //         currentLevel: 'Bronze',
@@ -382,7 +382,7 @@
 //         <div className="section-header">
 //           <h3 className="section-title">Your Level Status</h3>
 //         </div>
-        
+
 //         <div className="level-card">
 //           <div className="level-header">
 //             <div className="level-badge" style={{ backgroundColor: getLevelColor(levelInfo.currentLevel) }}>
@@ -480,7 +480,7 @@
 //             {userEvents && userEvents.length > 0 ? `${userEvents.length} event${userEvents.length !== 1 ? 's' : ''}` : 'No events'}
 //           </div>
 //         </div>
-        
+
 //         {userEvents && userEvents.length > 0 ? (
 //           <div className="events-grid">
 //             {userEvents.map((event) => (
@@ -493,9 +493,9 @@
 //                     </span>
 //                   </div>
 //                 </div>
-                
+
 //                 <p className="event-description">{event.description || 'No description available'}</p>
-                
+
 //                 <div className="event-details-grid">
 //                   <div className="detail-item">
 //                     <span className="detail-label">Tickets Sold</span>
@@ -509,19 +509,19 @@
 //                       </div>
 //                     </span>
 //                   </div>
-                  
+
 //                   <div className="detail-item">
 //                     <span className="detail-label">Ticket Price</span>
 //                     <span className="detail-value price">{safeFormatEther(event.baseTicketPrice)} ETH</span>
 //                   </div>
-                  
+
 //                   {event.venue && (
 //                     <div className="detail-item">
 //                       <span className="detail-label">Venue</span>
 //                       <span className="detail-value">{event.venue}</span>
 //                     </div>
 //                   )}
-                  
+
 //                   {event.date && (
 //                     <div className="detail-item">
 //                       <span className="detail-label">Date</span>
@@ -545,7 +545,7 @@
 //           </div>
 //         )}
 //       </div>
-      
+
 //       {/* Owned Tickets Section */}
 //       <div className="profile-section">
 //         <div className="section-header">
@@ -554,7 +554,7 @@
 //             {userTickets && userTickets.length > 0 ? `${userTickets.length} ticket${userTickets.length !== 1 ? 's' : ''}` : 'No tickets'}
 //           </div>
 //         </div>
-        
+
 //         {userTickets && userTickets.length > 0 ? (
 //           <div className="tickets-grid">
 //             {userTickets.map((ticket) => (
@@ -565,7 +565,7 @@
 //                   </div>
 //                   <h4 className="ticket-event-name">{getEventName(ticket.eventId)}</h4>
 //                 </div>
-                
+
 //                 <div className="ticket-details">
 //                   <div className="ticket-detail">
 //                     <span className="label">Ticket ID</span>
@@ -582,7 +582,7 @@
 //                     </div>
 //                   )}
 //                 </div>
-                
+
 //                 <div className="ticket-footer">
 //                   <div className="ticket-status">Valid</div>
 //                 </div>
@@ -626,7 +626,7 @@ import "./UserProfile.css"
  * Component to display the user's profile, including their created events, owned tickets, and level progression.
  */
 const UserProfile = ({ userEvents, userTickets, currentAccount, allEvents, userInfo }) => {
-  
+
   // Helper functions
   const safeFormatEther = (value) => {
     try {
@@ -644,7 +644,7 @@ const UserProfile = ({ userEvents, userTickets, currentAccount, allEvents, userI
     if (!timestamp) return 'TBD';
     try {
       const date = new Date(parseInt(timestamp) * 1000);
-      return date.toLocaleDateString() + ' ' + date.toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'});
+      return date.toLocaleDateString() + ' ' + date.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
     } catch (error) {
       return 'Invalid Date';
     }
@@ -654,7 +654,7 @@ const UserProfile = ({ userEvents, userTickets, currentAccount, allEvents, userI
     if (!address || typeof address !== 'string') return '';
     return `${address.substring(0, 6)}...${address.substring(address.length - 4)}`;
   };
-  
+
   const getEventName = (eventId) => {
     const event = allEvents?.find(e => e.eventId === eventId);
     return event?.name || 'Unknown Event';
@@ -663,7 +663,7 @@ const UserProfile = ({ userEvents, userTickets, currentAccount, allEvents, userI
   // Level system helper functions based on contract logic
   const getLevelInfo = (ticketsBought) => {
     const tickets = parseInt(ticketsBought || 0);
-    
+
     if (tickets < 3) {
       return {
         currentLevel: 'Bronze',
@@ -762,9 +762,9 @@ const UserProfile = ({ userEvents, userTickets, currentAccount, allEvents, userI
   const totalTickets = parseInt(userInfo?.ticketsBought || 0);
 
   // Debug information
-  console.log('UserProfile - userInfo:', userInfo);
-  console.log('UserProfile - levelInfo:', levelInfo);
-  console.log('UserProfile - totalTickets:', totalTickets);
+  //console.log('UserProfile - userInfo:', userInfo);
+  //console.log('UserProfile - levelInfo:', levelInfo);
+  //console.log('UserProfile - totalTickets:', totalTickets);
 
   return (
     <div className="user-profile-container">
@@ -787,7 +787,7 @@ const UserProfile = ({ userEvents, userTickets, currentAccount, allEvents, userI
         <div className="section-header">
           <h3 className="section-title">Your Level Status</h3>
         </div>
-        
+
         <div className="level-card">
           <div className="level-header">
             <div className="level-badge" style={{ backgroundColor: getLevelColor(levelInfo.currentLevel) }}>
@@ -807,9 +807,9 @@ const UserProfile = ({ userEvents, userTickets, currentAccount, allEvents, userI
             </div>
             {levelInfo.ticketsForLevel !== 'Max' && (
               <div className="progress-bar">
-                <div 
-                  className="progress-fill" 
-                  style={{ 
+                <div
+                  className="progress-fill"
+                  style={{
                     width: `${(levelInfo.ticketsInLevel / levelInfo.ticketsForLevel) * 100}%`,
                     backgroundColor: getLevelColor(levelInfo.currentLevel)
                   }}
@@ -885,7 +885,7 @@ const UserProfile = ({ userEvents, userTickets, currentAccount, allEvents, userI
             {userEvents && userEvents.length > 0 ? `${userEvents.length} event${userEvents.length !== 1 ? 's' : ''}` : 'No events'}
           </div>
         </div>
-        
+
         {userEvents && userEvents.length > 0 ? (
           <div className="events-grid">
             {userEvents.map((event) => (
@@ -898,35 +898,35 @@ const UserProfile = ({ userEvents, userTickets, currentAccount, allEvents, userI
                     </span>
                   </div>
                 </div>
-                
+
                 <p className="event-description">{event.description || 'No description available'}</p>
-                
+
                 <div className="event-details-grid">
                   <div className="detail-item">
                     <span className="detail-label">Tickets Sold</span>
                     <span className="detail-value tickets-progress">
                       <span className="tickets-numbers">{event.soldTickets || 0} / {event.totalTickets || 0}</span>
                       <div className="progress-bar">
-                        <div 
-                          className="progress-fill" 
+                        <div
+                          className="progress-fill"
                           style={{ width: `${((event.soldTickets || 0) / (event.totalTickets || 1)) * 100}%` }}
                         ></div>
                       </div>
                     </span>
                   </div>
-                  
+
                   <div className="detail-item">
                     <span className="detail-label">Ticket Price</span>
                     <span className="detail-value price">{safeFormatEther(event.baseTicketPrice)} ETH</span>
                   </div>
-                  
+
                   {event.venue && (
                     <div className="detail-item">
                       <span className="detail-label">Venue</span>
                       <span className="detail-value">{event.venue}</span>
                     </div>
                   )}
-                  
+
                   {event.date && (
                     <div className="detail-item">
                       <span className="detail-label">Date</span>
@@ -941,7 +941,7 @@ const UserProfile = ({ userEvents, userTickets, currentAccount, allEvents, userI
           <div className="empty-state">
             <div className="empty-icon">🎪</div>
             <p>You haven't created any events yet.</p>
-            <button 
+            <button
               className="create-first-event-btn"
               onClick={() => window.location.hash = '#create'}
             >
@@ -950,7 +950,7 @@ const UserProfile = ({ userEvents, userTickets, currentAccount, allEvents, userI
           </div>
         )}
       </div>
-      
+
       {/* Owned Tickets Section */}
       <div className="profile-section">
         <div className="section-header">
@@ -959,7 +959,7 @@ const UserProfile = ({ userEvents, userTickets, currentAccount, allEvents, userI
             {userTickets && userTickets.length > 0 ? `${userTickets.length} ticket${userTickets.length !== 1 ? 's' : ''}` : 'No tickets'}
           </div>
         </div>
-        
+
         {userTickets && userTickets.length > 0 ? (
           <div className="tickets-grid">
             {userTickets.map((ticket) => (
@@ -970,7 +970,7 @@ const UserProfile = ({ userEvents, userTickets, currentAccount, allEvents, userI
                   </div>
                   <h4 className="ticket-event-name">{getEventName(ticket.eventId)}</h4>
                 </div>
-                
+
                 <div className="ticket-details">
                   <div className="ticket-detail">
                     <span className="label">Ticket ID</span>
@@ -987,7 +987,7 @@ const UserProfile = ({ userEvents, userTickets, currentAccount, allEvents, userI
                     </div>
                   )}
                 </div>
-                
+
                 <div className="ticket-footer">
                   <div className="ticket-status">Valid</div>
                 </div>
@@ -998,7 +998,7 @@ const UserProfile = ({ userEvents, userTickets, currentAccount, allEvents, userI
           <div className="empty-state">
             <div className="empty-icon">🎫</div>
             <p>You don't own any tickets yet.</p>
-            <button 
+            <button
               className="buy-first-ticket-btn"
               onClick={() => window.location.hash = '#events'}
             >
