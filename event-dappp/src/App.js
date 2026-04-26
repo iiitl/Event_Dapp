@@ -88,8 +88,7 @@
 //       if (primaryWallet && primaryWallet.address) {
 //         setCurrentAccount(primaryWallet.address);
 //         setMessage('Wallet connected successfully via Privy!');
-//         console.log('Connected account via Privy:', primaryWallet.address);
-//         console.log('Wallet type:', primaryWallet.walletClientType);
+
 //       }
 //     } else if (ready && !authenticated) {
 //       setCurrentAccount(null);
@@ -636,8 +635,7 @@ function AppContent() {
       if (primaryWallet && primaryWallet.address) {
         setCurrentAccount(primaryWallet.address);
         setMessage('Wallet connected successfully via Privy!');
-        console.log('Connected account via Privy:', primaryWallet.address);
-        console.log('Wallet type:', primaryWallet.walletClientType);
+
       }
     } else if (ready && !authenticated) {
       setCurrentAccount(null);
@@ -665,16 +663,12 @@ function AppContent() {
           const ethersProvider = new BrowserProvider(provider);
           const eventContract = new Contract(CONTRACT_ADDRESS, CONTRACT_ABI, ethersProvider);
 
-          console.log('Fetching user info for account:', currentAccount);
+
           
           // Get user info from contract
           const info = await eventContract.userInfo(currentAccount);
           
-          console.log('Raw contract response:', {
-            ticketsBought: info.ticketsBought.toString(),
-            level: info.level.toString(),
-            specialOfferCount: info.specialOfferCount.toString()
-          });
+
 
           const levels = ['None', 'Bronze', 'Silver', 'Gold', 'Platinum'];
           const userLevel = levels[info.level];
@@ -685,7 +679,7 @@ function AppContent() {
             specialOfferCount: info.specialOfferCount.toString(),
           };
           
-          console.log('Processed user info:', userInfoData);
+
           setUserInfo(userInfoData);
 
         } catch (error) {
@@ -724,11 +718,7 @@ function AppContent() {
           specialOfferCount: info.specialOfferCount.toString(),
         });
         
-        console.log('User info refreshed:', {
-          ticketsBought: info.ticketsBought.toString(),
-          level: userLevel,
-          specialOfferCount: info.specialOfferCount.toString(),
-        });
+
         
       } catch (error) {
         console.error("Error refreshing user info:", error);

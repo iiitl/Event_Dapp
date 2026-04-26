@@ -764,7 +764,7 @@
 //       // Get the current dynamic ticket price from the smart contract
 //       const currentTicketPrice = await eventContract.ticketPrice(event.eventId);
       
-//       console.log(`Dynamic price for event ${event.eventId}:`, formatEther(currentTicketPrice), 'ETH');
+
       
 //       // Send the transaction with the dynamic price
 //       const tx = await eventContract.buyTicket(event.eventId, {
@@ -1154,7 +1154,7 @@ const EventList = ({ events, currentAccount, setLoading, setMessage, refetch, fo
       // Get the current dynamic ticket price from the smart contract
       const currentTicketPrice = await eventContract.ticketPrice(event.eventId);
       
-      console.log(`Dynamic price for event ${event.eventId}:`, formatEther(currentTicketPrice), 'ETH');
+
       
       // Send the transaction with the dynamic price
       const tx = await eventContract.buyTicket(event.eventId, {
