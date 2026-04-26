@@ -761,10 +761,7 @@ const UserProfile = ({ userEvents, userTickets, currentAccount, allEvents, userI
   const levelInfo = getLevelInfo(userInfo?.ticketsBought || 0);
   const totalTickets = parseInt(userInfo?.ticketsBought || 0);
 
-  // Debug information
-  console.log('UserProfile - userInfo:', userInfo);
-  console.log('UserProfile - levelInfo:', levelInfo);
-  console.log('UserProfile - totalTickets:', totalTickets);
+  // Debug logs removed for production
 
   return (
     <div className="user-profile-container">
