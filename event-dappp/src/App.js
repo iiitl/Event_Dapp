@@ -636,8 +636,10 @@ function AppContent() {
       if (primaryWallet && primaryWallet.address) {
         setCurrentAccount(primaryWallet.address);
         setMessage('Wallet connected successfully via Privy!');
-        console.log('Connected account via Privy:', primaryWallet.address);
-        console.log('Wallet type:', primaryWallet.walletClientType);
+        if (process.env.NODE_ENV === 'development') {
+          console.log('Connected account via Privy:', primaryWallet.address);
+          console.log('Wallet type:', primaryWallet.walletClientType);
+        }
       }
     } else if (ready && !authenticated) {
       setCurrentAccount(null);
@@ -685,8 +687,11 @@ function AppContent() {
             specialOfferCount: info.specialOfferCount.toString(),
           };
           
-          console.log('Processed user info:', userInfoData);
           setUserInfo(userInfoData);
+
+          if (process.env.NODE_ENV === 'development') {
+            console.log('Processed user info:', userInfoData);
+          }
 
         } catch (error) {
           console.error("Error fetching user info:", error);
@@ -724,11 +729,13 @@ function AppContent() {
           specialOfferCount: info.specialOfferCount.toString(),
         });
         
-        console.log('User info refreshed:', {
-          ticketsBought: info.ticketsBought.toString(),
-          level: userLevel,
-          specialOfferCount: info.specialOfferCount.toString(),
-        });
+        if (process.env.NODE_ENV === 'development') {
+          console.log('User info refreshed:', {
+            ticketsBought: info.ticketsBought.toString(),
+            level: userLevel,
+            specialOfferCount: info.specialOfferCount.toString(),
+          });
+        }
         
       } catch (error) {
         console.error("Error refreshing user info:", error);
